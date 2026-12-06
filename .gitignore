@@ -1,39 +1,7 @@
-# Python
-__pycache__/
-*.py[cod]
-*.so
-.env
-venv/
-.venv/
-*.egg-info/
-.pytest_cache/
-dist/
-build/
 
-# IDE
-.idea/
-.vscode/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Output
-output/
-*.tmp
-temp/
-
-# Keys & Secrets
-*.key
-*.pem
-credentials.*
-
-# Node
-node_modules/
-
-
+# ========================================
+# CausalEduAgent - Git Ignore
+# ========================================
 
 # Python 虚拟环境
 .venv/
@@ -41,48 +9,72 @@ node_modules/
 venv/
 env/
 
-# Python 缓存
+# Python 缓存及编译文件
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
+*.so
 .pytest_cache/
 .mypy_cache/
+.cache/
 
-# PyCharm
+# Python 构建文件
+*.egg-info/
+dist/
+build/
+
+# IDE 配置
 .idea/
+.vscode/
+*.swp
+*.swo
 
-# macOS
+# 操作系统文件
 .DS_Store
+Thumbs.db
 
-# API 密钥及环境配置
+# API 密钥及敏感配置
 .env
 .env.*
 !.env.example
-*.pem
 *.key
+*.pem
+credentials.*
+
+# 本地 API 测试脚本
+check_api.py
+test_api.py
 
 # 日志及临时文件
 *.log
 logs/
 tmp/
 temp/
+*.tmp
 
-# 构建文件
-build/
-dist/
-*.egg-info/
-
-# 模型权重
-*.ckpt
-*.pth
-*.pt
-*.safetensors
+# 本地运行输出
+output/
 
 # 本地数据库
 *.db
 *.sqlite
 *.sqlite3
 
-# 本地API测试脚本（如含密钥）
-check_api.py
-test_api.py
+# Node.js 依赖
+node_modules/
+
+# Hugging Face 模型下载锁文件
+/models/**/.locks/
+/models/**/*.lock
+
+# ========================================
+# 保留以下项目核心内容：
+# app.py
+# src/
+# causal_engine/
+# causal_tests/
+# third_party/
+# models/
+# data/
+# docs/
+# tests/
+# ========================================
