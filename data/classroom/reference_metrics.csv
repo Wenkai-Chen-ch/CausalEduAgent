@@ -1,0 +1,4 @@
+﻿group,n,mean_before,mean_after,mean_gain,pass_before_n,pass_after_n,declined_n
+all,60,66.5667,72.5333,5.9667,45,53,10
+treatment,30,66.5,77.2667,10.7667,22,29,0
+control,30,66.6333,67.8,1.1667,23,24,10

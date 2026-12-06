@@ -1,0 +1,40 @@
+{
+  "success": true,
+  "task": "intervention",
+  "result": {
+    "algorithm": "CausalPFN",
+    "strategy": "针对性补偿教学",
+    "history_count": 240,
+    "treated_count": 124,
+    "control_count": 116,
+    "ATE": 5.0713348388671875,
+    "mean_query_CATE": 5.034608364105225,
+    "reports": [
+      {
+        "student_index": 0,
+        "strategy": "针对性补偿教学",
+        "cate": 6.782634735107422,
+        "cost_minutes": 20.0,
+        "utility": 4.782634735107422,
+        "positive_utility": true
+      },
+      {
+        "student_index": 1,
+        "strategy": "针对性补偿教学",
+        "cate": 4.787750244140625,
+        "cost_minutes": 20.0,
+        "utility": 2.787750244140625,
+        "positive_utility": true
+      },
+      {
+        "student_index": 2,
+        "strategy": "针对性补偿教学",
+        "cate": 3.5334396362304688,
+        "cost_minutes": 20.0,
+        "utility": 1.5334396362304688,
+        "positive_utility": true
+      }
+    ]
+  },
+  "elapsed_seconds": 2.993
+}

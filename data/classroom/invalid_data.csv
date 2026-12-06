@@ -1,0 +1,4 @@
+﻿student_id,prior_score,practice_time,learning_engagement,quiz_score,skill_score,final_score
+S001,65,bad,80,70,72,74
+S001,80,4,70,71,77,101
+S003,,3,60,61,62,63

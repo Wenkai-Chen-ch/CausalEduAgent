@@ -1,0 +1,46 @@
+{
+  "success": true,
+  "task": "diagnosis",
+  "result": {
+    "algorithm": "DoWhy GCM",
+    "target": "final_score",
+    "reference_count": 128,
+    "student_count": 1,
+    "reports": [
+      {
+        "student_index": 0,
+        "observed_value": 29.6,
+        "reference_mean": 45.66115267131563,
+        "attributions": [
+          {
+            "variable": "practice_time",
+            "attribution": 6.6216653785987525
+          },
+          {
+            "variable": "final_score",
+            "attribution": 0.09658462355515832
+          },
+          {
+            "variable": "skill_score",
+            "attribution": -0.18524050732685649
+          },
+          {
+            "variable": "prior_score",
+            "attribution": -1.5469001605418502
+          }
+        ],
+        "top_root_causes": [
+          {
+            "variable": "practice_time",
+            "attribution": 6.6216653785987525
+          },
+          {
+            "variable": "final_score",
+            "attribution": 0.09658462355515832
+          }
+        ]
+      }
+    ]
+  },
+  "elapsed_seconds": 9.314
+}

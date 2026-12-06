@@ -1,0 +1,88 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.env
+venv/
+.venv/
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output
+output/
+*.tmp
+temp/
+
+# Keys & Secrets
+*.key
+*.pem
+credentials.*
+
+# Node
+node_modules/
+
+
+
+# Python 虚拟环境
+.venv/
+.venv-causal/
+venv/
+env/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+# API 密钥及环境配置
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 日志及临时文件
+*.log
+logs/
+tmp/
+temp/
+
+# 构建文件
+build/
+dist/
+*.egg-info/
+
+# 模型权重
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+
+# 本地数据库
+*.db
+*.sqlite
+*.sqlite3
+
+# 本地API测试脚本（如含密钥）
+check_api.py
+test_api.py

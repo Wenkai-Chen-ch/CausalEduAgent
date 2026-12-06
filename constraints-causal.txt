@@ -1,0 +1,11 @@
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+scikit-learn==1.5.2
+networkx==3.4.2
+jax==0.4.35
+jaxlib==0.4.35
+tensorflow==2.18.1
+optax==0.2.4
+chex==0.1.88
+dm-haiku==0.0.13

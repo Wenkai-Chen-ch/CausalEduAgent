@@ -1,0 +1,91 @@
+{
+  "success": true,
+  "task": "discovery",
+  "result": {
+    "algorithm": "AVICI",
+    "sample_count": 128,
+    "nodes": [
+      "prior_score",
+      "practice_time",
+      "skill_score",
+      "final_score"
+    ],
+    "edges": [
+      {
+        "source": "skill_score",
+        "target": "practice_time",
+        "probability": 0.963993489742279
+      },
+      {
+        "source": "skill_score",
+        "target": "final_score",
+        "probability": 0.9100738763809204
+      }
+    ],
+    "rejected_edges": [
+      {
+        "source": "skill_score",
+        "target": "prior_score",
+        "probability": 0.6216015219688416,
+        "reason": "教学时序冲突"
+      }
+    ],
+    "probability_matrix": [
+      [
+        0.0,
+        0.3840893805027008,
+        0.2754758298397064,
+        0.21907564997673035
+      ],
+      [
+        0.04654092341661453,
+        0.0,
+        0.02890029177069664,
+        0.08374658226966858
+      ],
+      [
+        0.6216015219688416,
+        0.963993489742279,
+        0.0,
+        0.9100738763809204
+      ],
+      [
+        0.052411481738090515,
+        0.16277864575386047,
+        0.06336639076471329,
+        0.0
+      ]
+    ],
+    "adjacency_matrix": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "edge_count": 2,
+    "is_dag": true,
+    "threshold": 0.5,
+    "graph_status": "candidate"
+  },
+  "elapsed_seconds": 3.049
+}
